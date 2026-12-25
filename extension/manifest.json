@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "V2Ray for Chrome Only",
+  "version": "1.0",
+  "permissions": [
+    "proxy",
+    "storage",
+    "nativeMessaging",
+    "privacy"
+  ],
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4Opq6/Vju9KrU9LZe0y2NOQk4hoRzlRPuzGqmSM3qUywRYEJUInXJWztHlzInQECuT1ZmokfRbArKT+3PcMrR5G3xo9ZG3HSgrWt6f2WNMkACJK0oCwAI8wjtIynoVcUFDw/72oWeYaMLLi7dWCJgtIygbKrYy3uz2SkYe+w3nfNMqKQoeWdfU0T/CWeJmnhrn8nRTXdK6P1Ornm0VpBNRFpD+t0ugzjhWMPpG4GJjMyRvG22d3eYH9YxUpz1CyC30N9d4vWMy4Bwej34tpmEruc0rk3T/yVljNtGLthskIUlO+w8Q/R7iXghcEgUSbA7jQXbQRSD66SKKrZs37d1QIDAQAB"
+}
